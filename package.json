@@ -52,6 +52,6 @@
     "npm-run-all2": "9.1.0",
     "publint": "0.3.25",
     "rimraf": "6.1.5",
-    "rollup": "5.0.2"
+    "rollup": "5.0.4"
   }
 }
